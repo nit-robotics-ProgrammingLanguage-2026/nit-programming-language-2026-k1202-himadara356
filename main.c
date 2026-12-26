@@ -22,7 +22,7 @@ int fill(int x, int y)
     {
            return 0;
     }
-    if else(input[x][y] = {1})
+    else if(input[x][y] = {1})
     {
            output[y][x] = 1;
     }
