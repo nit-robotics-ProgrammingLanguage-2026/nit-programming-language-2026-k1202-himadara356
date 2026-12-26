@@ -27,11 +27,10 @@ int fill(int x, int y)
     count += fill(x+1,y);
     count += fill(x-1,y);
     count += fill(x,y-1);
-    count += fill(x,y-1);
+    count += fill(x,y+1);
        return count;
     
         /* TODO: 境界チェック・値チェック・訪問済みチェックを行い、上下左右を再帰呼び出しする */
-    return 0;
 }
 
 int main(void)
