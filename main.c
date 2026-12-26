@@ -22,6 +22,10 @@ int fill(int x, int y)
     {
            return 0;
     }
+    if else(input[x][y] = {1})
+    {
+           output[y][x] = 1;
+    }
         /* TODO: 境界チェック・値チェック・訪問済みチェックを行い、上下左右を再帰呼び出しする */
     return 0;
 }
