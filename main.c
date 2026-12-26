@@ -18,7 +18,7 @@ int output[12][12] = {0};
 
 int fill(int x, int y)
 {
-    if (x<0||x>=12||y<0||y>=12)
+    if (x<0||x>=12||y<0||y>=12||input[y][x]!=1)
     {
            return 0;
     }
