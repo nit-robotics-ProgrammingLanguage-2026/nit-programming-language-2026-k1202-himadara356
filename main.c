@@ -18,8 +18,19 @@ int output[12][12] = {0};
 
 int fill(int x, int y)
 {
-    /* TODO: 境界チェック・値チェック・訪問済みチェックを行い、上下左右を再帰呼び出しする */
-    return 0;
+    if (x<0||x>=12||y<0||y>=12||input[y][x]!=1||output[y][x] == 1)
+    {
+           return 0;
+    }
+           output[y][x] = 1;
+    int count = 1;
+    count += fill(x+1,y);
+    count += fill(x-1,y);
+    count += fill(x,y-1);
+    count += fill(x,y+1);
+       return count;
+    
+        /* TODO: 境界チェック・値チェック・訪問済みチェックを行い、上下左右を再帰呼び出しする */
 }
 
 int main(void)
